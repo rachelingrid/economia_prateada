@@ -4,7 +4,7 @@ App offline de coleta do projeto **"Termografia Infravermelha como Ferramenta de
 Envelhecimento Fisiológico"** (PEB/COPPE/UFRJ). Pesquisadora responsável: Márcia Ramos da Silva
 do Nascimento. Orientador: Prof. Dr. Maurício Cagy.
 
-**Endereço:** https://rachelingrid.github.io/ECONOMIA_PRATEADA/
+**Endereço:** https://rachelingrid.github.io/economia_prateada/
 
 App independente: banco próprio no aparelho, exportação própria, códigos `EF-AAMM-XXXX`.
 Funciona offline e não depende de nenhum outro repositório. Em `lib/` estão o conversor
