@@ -1,0 +1,9 @@
+# Dados de participantes NUNCA vão para o GitHub (repositório público)
+envelhecimento_backup_*.json
+envelhecimento_coleta_*.csv
+envelhecimento_rois_*.csv
+*_imagens_*.zip
+dados/
+*.jpg
+*.JPG
+*.pdf
